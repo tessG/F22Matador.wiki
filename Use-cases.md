@@ -20,8 +20,10 @@ The property is owned by another Player: The system displays the owner and the a
 If the field invokes a withdrawal (Player must pay) or a deposit (the Player will receive) the system will inform the user and display an option to continue the game. The system will withdraw or deposit the amount (see use case DoTransaction). 
 Alternatively, if the field invokes a choice, the options are displayed and the Player must choose.(see SpecialConsequence)
 
-### LandOnOrPassStartField:  
-The user lands on the start field or moves past it. The system displays a message to inform the user that a start fee has been deposited to the players account.
+### LandOnTax
+System asks player to pay a fixed amount. Player accepts and the system withdraws the amount from the users BankAccount.
+Player rejects, and the system shows a dialog informing the Player that instead, 10 % of his assets(cash, value of buildings and properties included) will be withdrawn from his BankAccount. 
+
 
 ### DoTransaction
 The system adds the amount to the Player's account and displays the new balance. The system checks if the balance is a negative number. If it is, the message informs that the Player has lost and cannot continue the game. Otherwise, the system displays option to continue (see TakeTurn).
